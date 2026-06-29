@@ -1,0 +1,56 @@
+original_key,display_name,abbrev,unit,payout,active,notes,aliases
+lam-install,Laminate Install,lam-install,SF,1.1,yes,Starter line item; set office-approved payout.,laminate install; lam install
+measure,Measurement,measure,EA,25,yes,Measurement payout when assigned.,measurement; measure
+restretch-warranty,Restretch - Warranty,restretch-warranty,SYD,0.4,yes,Warranty restretch review line.,warranty restretch; restretch warranty; rstrch warranty
+restretch-out-warranty,Restretch - Out of Warranty,restretch-out-warranty,SYD,0.4,yes,Out-of-warranty restretch review line.,out of warranty restretch; restretch out of warranty; rstrch out warranty
+pattern-addon,Herringbone / Pattern Add-On,pattern-addon,SF,0.25,yes,"Use for herringbone, chevron, or specialty pattern add-ons.",herringbone; chevron; pattern add on; multi width pattern
+toilet-rr,Toilet R/R,toilet-rr,EA,45,yes,Remove and reset toilet.,toilet; toilet rr; toilet remove replace
+wool-cpt-install,Wool Carpet Install,wool-cpt-install,SYD,4.75,yes,Dedicated wool carpet install payout.,wool carpet; wool cpt; wool install
+rhaul-cpt-pad,Rip & Haul Carpet/Pad,rhaul-cpt-pad,SYD,0.11,yes,Carpet and pad removal.,rip haul carpet pad; remove haul carpet pad; r h carpet pad; carpet pad removal
+baseboard-rr,Baseboard R/R,baseboard-rr,LF,1.2,yes,Baseboard remove and reset/install.,baseboard; baseboard rr; base board; remove install baseboard
+travel-extended,Travel - Extended,travel-extended,MI,1.25,yes,Extended travel payout.,extended travel; travel over; travel
+rhaul-hwd-nail,Rip & Haul Nail-Down HWD,rhaul-hwd-nail,SF,1.45,yes,Nail-down hardwood removal.,rip haul nail down wood; remove haul nail down wood; nail down wood removal; hwd nail removal
+door-trim,Trim Interior Door,door-trim,EA,15,yes,Interior door trimming.,trim interior door; door trim; trimming doors
+rhaul-cpt-pad-glue,Rip & Haul Glue-Down Carpet/Pad,rhaul-cpt-pad-glue,SYD,0.2,yes,Glue-down carpet and pad removal.,rip haul glue down carpet; remove haul glued carpet; glue down carpet removal
+large-format-tile-addon,Large Format Tile Add-On,large-format-tile-addon,SF,1.75,yes,Large format tile add-on.,large format tile; large tile
+rhaul-floating-floor,Rip & Haul Floating Floor,rhaul-floating-floor,SF,0.5,yes,"Floating wood, laminate, or plank removal.",rip haul floating floor; remove haul floating floor; floating floor removal
+rhaul-sheet-vinyl-conc,Rip & Haul Sheet Vinyl over Concrete,rhaul-sheet-vinyl-conc,SYD,0.5,yes,Sheet vinyl removal over concrete.,rip haul sheet vinyl concrete; remove haul sheet vinyl concrete; sheet vinyl over concrete removal
+vinyl-cpt-base-install,Vinyl/CPT Base Install,vinyl-cpt-base-install,LF,0.55,yes,Vinyl or carpet base install.,vinyl base; cpt base; carpet base; wall base
+bed-rr,Bed R/R,bed-rr,EA,45,yes,Bed disassemble and reassemble.,bed rr; bed remove replace; disassemble bed; assemble bed
+rhaul-sheet-vinyl-wood,Rip & Haul Sheet Vinyl over Wood,rhaul-sheet-vinyl-wood,SYD,0.5,yes,Sheet vinyl removal over wood.,rip haul sheet vinyl wood; remove haul sheet vinyl wood; sheet vinyl over wood removal
+rhaul-cpt-pad-hsf,Rip & Haul Carpet/Pad for HSF,rhaul-cpt-pad-hsf,SYD,0.15,yes,Carpet and pad removal before hard surface work.,rip haul carpet pad hsf; remove carpet pad for hsf; carpet pad hard surface removal
+custom-work,Custom Work,custom-work,EA,1,yes,Custom work pays per reviewed quantity.,custom work; custom labor; misc labor
+cpt-tile-install,Carpet Tile Install,cpt-tile-install,SYD,4,yes,Carpet tile install payout.,carpet tile install; cpt tile; carpet tile
+min-lam,Minimum - Laminate,min-lam,EA,165,yes,Installer minimum charge.,minimum laminate; laminate minimum
+min-prefin-hwd,Minimum - Prefinished HWD,min-prefin-hwd,EA,165,yes,Installer minimum charge.,minimum prefinished wood; minimum hwd; prefinished wood minimum
+min-restretch,Minimum - Restretch,min-restretch,EA,75,yes,Installer minimum charge.,minimum restretch; restretch minimum
+min-sheet-vinyl,Minimum - Sheet Vinyl,min-sheet-vinyl,EA,165,yes,Installer minimum charge.,minimum sheet vinyl; sheet vinyl minimum
+min-lvp-click,Minimum - LVP Click,min-lvp-click,EA,165,yes,Installer minimum charge.,minimum lvp click; lvp click minimum; vinyl click minimum
+min-wood-click,Minimum - Wood Click,min-wood-click,EA,165,yes,Installer minimum charge.,minimum wood click; wood click minimum
+rhaul-adhered-hsf,Rip & Haul Adhered HSF,rhaul-adhered-hsf,SF,1.5,yes,Adhered hard surface removal.,rip haul adhered hsf; remove haul adhered hard surface; adhered hard surface removal
+rhaul-floating-hsf,Rip & Haul Floating HSF,rhaul-floating-hsf,SF,0.5,yes,Floating hard surface removal.,rip haul floating hsf; remove haul floating hard surface; floating hard surface removal
+cpt-install,Carpet Install,cpt-install,SYD,4,yes,Basic carpet install.,carpet install; cpt install; basic carpet
+cpt-glue-install,Carpet Glue-Down Install,cpt-glue-install,SYD,4,yes,Glue-down carpet install.,carpet glue down; cpt glue; glue down carpet
+basic-steps,Basic Steps,basic-steps,EA,1.25,yes,Basic step install.,basic step; basic steps; box step; hollywood step; waterfall step
+cap-a-tread,Cap-A-Tread Step/Riser,cap-a-tread,EA,15,yes,Cap-a-tread step or riser install.,cap a tread; cap-a-tread; step riser
+skim-coat,Skim Coat,skim-coat,SF,0.5,yes,Skim coat subfloor prep.,skim coat; skimcoat
+cer-install,Ceramic Install,cer-install,SF,4.12,yes,Ceramic tile install.,ceramic install; cer install; tile install
+furn-move-room,Furniture Moving - Room,furn-move-room,EA,30,yes,Room-based furniture moving.,furniture moving room; furn moving room; by room furniture
+backer-board,Backer Board Install,backer-board,SF,1.3,yes,Backer board install.,backer board; backerboard
+backsplash,Backsplash,backsplash,EA,390,yes,Backsplash install payout.,backsplash; back splash
+furn-move-area,Furniture Moving - Area,furn-move-area,SF,0.08,yes,Area-based furniture moving.,furniture moving area; furn moving sf; per sf furniture
+plywood-underlayment,Plywood Underlayment Install,plywood-underlayment,SF,0.62,yes,Plywood underlayment install.,plywood install; plywood underlayment; underlayment plywood
+runner-stair,Stair/Tread Runner,runner-stair,EA,100,yes,Stair or tread runner install.,stair runner; tread runner; runner install
+hwd-nail-install,HWD Nail-Down Install,hwd-nail-install,SF,1.6,yes,Prefinished nail-down hardwood install.,hwd nail; hardwood nail down; prefin nail down wood
+hwd-glue-install,HWD Glue-Down Install,hwd-glue-install,SF,1.6,yes,Prefinished glue-down hardwood install.,hwd glue; hardwood glue down; prefin glue down wood
+subfloor-heavy-prep,Heavy Subfloor Prep,subfloor-heavy-prep,SF,0.5,yes,Heavy subfloor prep.,heavy subfloor prep; subfloor prep heavy
+subfloor-custom-prep,Custom Subfloor Prep,subfloor-custom-prep,SF,1,yes,Custom subfloor prep; confirm before approval.,custom subfloor prep; subfloor prep custom
+wood-click-small,Wood Click Install - Small,wood-click-small,SF,1.05,yes,Wood click install size tier.,wood click small; wood click up to; basic wood click
+vinyl-tile-glue-install,Vinyl Tile Glue-Down,vinyl-tile-glue-install,SF,0.7,yes,Vinyl tile glue-down install.,vinyl tile glue down; vct glue; basic vinyl tile
+wood-click-mid,Wood Click Install - Mid,wood-click-mid,SF,1.05,yes,Wood click install size tier.,wood click mid; wood click middle
+lvp-click-install,LVP Click Install,lvp-click-install,SF,0.9,yes,Vinyl plank click-lock install.,lvp click; vinyl plank click; click lock vinyl plank
+appliance-rr,Appliance R/R,appliance-rr,EA,25,yes,Move appliance without disconnect/reconnect.,appliance; appliance rr; appliance remove replace
+wood-click-large,Wood Click Install - Large,wood-click-large,SF,1.05,yes,Wood click install size tier.,wood click large
+sheet-vinyl-install,Sheet Vinyl Install,sheet-vinyl-install,SYD,6.7,yes,Sheet vinyl install.,sheet vinyl install; vinyl sheet install
+inspection,Inspection,inspection,EA,50,yes,Inspection payout.,inspection; inspect
+outlet-cutout,Outlet Cutout,outlet-cutout,EA,5,yes,Electrical outlet cutout.,outlet cutout; electrical outlet cutout; cutout

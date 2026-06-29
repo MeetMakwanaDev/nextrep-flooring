@@ -1,0 +1,38 @@
+{
+  "name": "next-step-flooring",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:local": "node scripts/local-preview.mjs --dev",
+    "build": "next build",
+    "start": "next start",
+    "preview:local": "node scripts/local-preview.mjs",
+    "local:stop": "node scripts/local-preview.mjs --stop-all",
+    "lint": "eslint",
+    "launch:browser": "node scripts/verify-launch-clickthrough.mjs",
+    "launch:browser:auth": "node scripts/verify-launch-clickthrough.mjs --require-auth --provision-test-user",
+    "launch:check": "npm run lint && npm run build && node scripts/audit-launch-actions.mjs && node scripts/audit-runtime-hygiene.mjs && node scripts/audit-source-inventory.mjs && node scripts/verify-launch-schema.mjs && node scripts/verify-launch-routes.mjs && node scripts/verify-local-export-files.mjs && node scripts/verify-qa-workflow-jobs.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.103.2",
+    "next": "16.2.4",
+    "pdf-lib": "^1.17.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "overrides": {
+    "postcss": "^8.5.14"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.4",
+    "playwright-core": "^1.60.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
